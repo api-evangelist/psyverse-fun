@@ -65,4 +65,114 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://psyverse.fun/
+
+**Areas:** Company
+
+## AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel on APIs.io
+
+Everything profiled for AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/psyverse-fun/](https://apis.io/providers/psyverse-fun/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [AgentRead API](https://apis.io/apis/psyverse-fun/agentread-api/) — API for AgentRead x402 – Web-to-Markdown, Consent Audit & Site Intel
+- [AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel API](https://apis.io/apis/psyverse-fun/psyverse-fun-api/) — AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel API as documented publicly. Contract generated from the documentation by API Evangelist…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetApiCatalogResponse](https://apis.io/schemas/psyverse-fun/psyverse-fun-get-api-catalog-response/)
+- [GetApiStackBriefResponse](https://apis.io/schemas/psyverse-fun/psyverse-fun-get-api-stack-brief-response/)
+- [GetApiStarterPackResponse](https://apis.io/schemas/psyverse-fun/psyverse-fun-get-api-starter-pack-response/)
+- [PostApiRoiCalcResponse](https://apis.io/schemas/psyverse-fun/psyverse-fun-post-api-roi-calc-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Psyverse Fun Context](https://apis.io/jsonld/psyverse-fun/psyverse-fun-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel API Rules](https://apis.io/rules/psyverse-fun/psyverse-fun-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel Domain Security](https://apis.io/security/psyverse-fun/psyverse-fun-domain-security/)
+- [AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel Trust Center](https://apis.io/security/psyverse-fun/psyverse-fun-trust-center/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://psyverse.fun/)
+- [API reference](https://apidocs.psyverse.fun/)
+- [Compliance](https://trust.psyverse.fun/)
+
+## API Evangelist rating
+
+**Kin Score 33.8** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 51.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 12.8 |
+
+**Agent readiness 21.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/psyverse-fun/](https://apis.io/providers/psyverse-fun/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AgentRead x402 — Web-to-Markdown, Consent Audit & Site Intel: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/psyverse-fun/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
